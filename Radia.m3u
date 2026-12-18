@@ -1,14 +1,14 @@
 #EXTM3U
 #EXTINF:0, group-title="Radio" radio="true",Złote Przeboje Warszawa
-http://stream14.radioagora.pl:80/tuba8936-1.mp3
+http://radiostream.pl/tuba8936-1.mp3
 #EXTINF:0, group-title="Radio" radio="true",Radio 357 
-https://stream.rcs.revma.com/ye5kghkgcm0uv
+https://stream.radio357.pl/
 #EXTINF:0, group-title="Radio" radio="true",Radio Nowy Świat 
 http://n14a-eu.rcs.revma.com/ypqt40u0x1zuv?fbclid=IwAR33C5SCJBsBw9ab7AG1KshPNBHjkQm1r30xnSeG7fJqgx16O4m7g7AzSZw&rj-ttl=5&rj-tok=AAABdIjUhZYAWax5yx0dcl16dQ
 #EXTINF:0, group-title="Radio" radio="true",Halo Radio
 https://s3.radio.co/s6b9e36d1c/listen
 #EXTINF:0, group-title="Radio" radio="true",Antyradio Warszawa 
-https://n-12-1.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx?audio=5
+https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx
 #EXTINF:0, group-title="Radio" radio="true",Radio Plus Warszawa 
 https://pl04.cdn.eurozet.pl/plu-waw.mp3
 #EXTINF:0, group-title="Radio" radio="true",RMF FM
@@ -42,15 +42,15 @@ https://n02a-eu.rcs.revma.com/1nnezw8qz7zuv?rj-ttl=5&rj-tok=AAABfZ2L7tEA8MxWf6QW
 #EXTINF:0, group-title="Radio" radio="true",Newonce Radio
 https://stream.open.fm/374
 #EXTINF:0, group-title="Radio" radio="true",TOK FM
-http://olsztyn.radio.pionier.net.pl:8000/z/radiotok4.ogg
+https://radiostream.pl/tuba10-1.mp3
 #EXTINF:0, group-title="Radio" radio="true",Radio Trendy
 http://stream.trendyradio.pl:8000/h
 #EXTINF:0, group-title="Radio" radio="true",RDN Małopolska
 https://stream1.dabcom.pl/rdn_mpl
 #EXTINF:0, group-title="Radio" radio="true",Meloradio
-https://bit.ly/2zWCKMb
+https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx?audio=5
 #EXTINF:0, group-title="Radio" radio="true",Planeta FM
-http://s1.slotex.pl:7384/;
+http://pl01.cdn.eurozet.pl/pla-net.mp3
 #EXTINF:0, group-title="Radio" radio="true",VOX FM Warszawa
 http://hd.digitalradio.mx:5906/;
 #EXTINF:0, group-title="Radio" radio="true",VOX FM 90
@@ -60,11 +60,11 @@ https://ic1.smcdn.pl/6100-1.mp3
 #EXTINF:0, group-title="Radio" radio="true",VOX FM Disco Party
 https://ic1.smcdn.pl/6180-1.mp3
 #EXTINF:0, group-title="Radio" radio="true",SuperNova Warszawa
-https://radio.stream.smcdn.pl/icradio-p/1380-1.aac/playlist.m3u8
+https://ic1.smcdn.pl/1070-1.mp3
 #EXTINF:0, group-title="Radio" radio="true",ESKA Wrosław
 https://ic2.smcdn.pl/2180-2.aac
 #EXTINF:0, group-title="Radio" radio="true",Radio 90
-http://stream0.radio90.pl:8000/radio90_128kbps_stereo.mp3
+http://stream.radio90.pl:8000/radio90_128kbps_stereo.mp3
 #EXTINF:0, group-title="Radio" radio="true",Radio 5
 https://streaming.radio5.com.pl:8888/radio5suwalki
 #EXTINF:0, group-title="Radio" radio="true",Radio 7
@@ -74,11 +74,11 @@ https://stream.weekendfm.pl/weekendfm_najlepsza
 #EXTINF:0, group-title="Radio" radio="true",Radio Wnet
 http://audio.radiownet.pl:8000/stream
 #EXTINF:0, group-title="Radio" radio="true",Radio Kolor
-https://stream.radiojar.com/xt0cf1v8938uv
+https://stream.rcs.revma.com/zbq79057xd3vv
 #EXTINF:0, group-title="Radio" radio="true",Radio Silesia
 http://s1.slotex.pl:7926/stream/1/;stream.mp3
 #EXTINF:0, group-title="Radio" radio="true",SmoothJazz Radio
-https://www.liveradio.es/http://stream14.shoutcastsolutions.com:8057/256stream
+https://bcast.vigormultimedia.com:48888/sjcompl320mp3
 #EXTINF:0, group-title="Radio" radio="true",Radio Pogoda
 http://stream13.radioagora.pl/tuba138-1.mp3
 #EXTINF:0, group-title="Radio" radio="true",Nasze Radio
@@ -86,15 +86,15 @@ https://online.nasze.fm:8443/stream
 #EXTINF:0, group-title="Radio" radio="true",RadioSpacja
 https://s4.radio.co/s8c7d5e4e1/listen
 #EXTINF:0, group-title="Radio" radio="true",Polskie Radio 1 
-http://stream3.polskieradio.pl:8900/
+https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8
 #EXTINF:0, group-title="Radio" radio="true",Polskie Radio 2 
-http://stream3.polskieradio.pl:8902/
+https://stream12.polskieradio.pl/pr2/pr2.sdp/playlist.m3u8
 #EXTINF:0, group-title="Radio" radio="true",Polskie Radio 3
-http://stream3.polskieradio.pl:8904/
+https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8
 #EXTINF:0, group-title="Radio" radio="true",Polskie Radio 4
-http://stream3.polskieradio.pl:8906/
+https://stream14.polskieradio.pl/pr4/pr4.sdp/playlist.m3u8
 #EXTINF:0, group-title="Radio" radio="true",Polskie Radio 24
-http://stream3.polskieradio.pl:8080/
+https://stream15.polskieradio.pl/pr24/pr24.sdp/playlist.m3u8
 #EXTINF:0, group-title="Radio" radio="true",Radio Maryja
 http://51.68.135.155:80/stream
 #EXTINF:0, group-title="Radio" radio="true",ChatGPT Radio
